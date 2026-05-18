@@ -7,3 +7,7 @@ __pycache__/
 dist/
 *.egg-info/
 .DS_Store
+# env/ 目录存放大模型密钥与本地配置，整目录不提交（保留示例文件供仓库跟踪）
+env/*
+!env/.env.example
+skill-score-report/
